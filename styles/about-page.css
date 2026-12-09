@@ -1,0 +1,25 @@
+.about-page{
+    height:500px;
+    margin-top:15px;
+    margin-left:6px;
+    margin-right:6px;
+    border-radius: 10px;
+    
+    
+}
+
+.heading2{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transform: translateY(100px);
+}
+
+.description2{
+    transform: translateY(150px);
+    margin-left:80px;
+    margin-right:80px;
+    line-height:23px;
+    text-align: center;   
+}
+

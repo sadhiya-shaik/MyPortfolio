@@ -1,0 +1,22 @@
+.header{
+    background-color:#FFFFFF ;
+    padding:20px;
+    border-bottom-style: solid;
+    border-bottom-color: #E2E8F0;
+    border-bottom-width: 1px;
+}
+.navigation{
+    display: flex;
+    justify-content: flex-end;
+    gap:30px;  
+}
+.navigation a{
+    text-decoration: none;
+    color:#1e3a5f;
+    font-weight: 500;
+}
+.navigation a:hover{
+    color:#2563eb;
+}
+
+

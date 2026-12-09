@@ -1,0 +1,83 @@
+.home-page{
+    background-color: #011327;
+    font-family: 'Inter',sans-serif;
+    border-radius:25px;
+    margin-left:4px;
+    margin-right:4px;
+    margin-top: 30px;
+    height:500px;
+    display:flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    margin-top: 50px;
+    color:white;
+}
+
+p{
+    font-family: 'Inter',sans-serif;
+    margin:0px;
+}
+
+
+.logo{
+    width:600px
+}
+
+.links{
+    color:#1E3A5F;
+    text-decoration-line: None;
+   
+}
+
+.links:hover{
+    color:#2563EB;
+}
+
+.intro-des{
+    margin-left: 80px;
+    margin-right: 80px;
+    align-items: center;
+}
+.name{
+    font-family: 'Inter',sans-serif;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    font-weight:600;
+}
+.education{
+    
+    font-size: small;
+    margin-top: 0px;
+    margin-bottom: 25px;
+    font-weight: 5px;
+}
+.description{
+    line-height: 25px;
+    color:white;
+    margin-bottom: 20px;
+}
+.quote{
+    color:white;
+    margin-bottom: 10px;
+}
+.contact-button{
+    color: #011327;
+    background-color: #E2E8F0;
+    height:30px;
+    padding-top:10px;
+    padding-bottom:10px;
+    padding-left:15px;
+    padding-right:15px;
+    
+    margin-top:20px;
+    border:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+.contact-button:hover{
+    background-color: #8a95a3;
+}
+
+

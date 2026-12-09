@@ -1,0 +1,50 @@
+.contact-page{
+    height:500px;
+    margin-left:0px;
+    margin-right: 0px;
+    background-color: #011327;
+    margin-top:15px;
+    border-radius: 15px;
+    justify-content: center;
+    
+    text-align: center;
+    color:white;
+}
+
+.logo-img{
+    height:30px;
+    width:30px;
+    border-radius:15px;   
+}
+.contact-img-button{
+    height:40px;
+    width:40px;
+    border-radius:20px;
+    align-items:center;
+    margin-right: 12px;
+    border:none;
+    
+}
+.contact-img-button:hover{
+    height:50px;
+    width:50px;
+    border-radius:25px;
+}
+.description3{
+    transform:translateY(120px);
+    height:150px
+}
+.contact-details{
+    height:100px;
+    transform: translateY(280px);
+}
+.logo-main-cont{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    height:100px;
+}
+.logo-cont{
+    height:60px;
+    margin-right: 15px;
+}
