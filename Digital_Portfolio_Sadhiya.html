@@ -1,0 +1,100 @@
+<html>
+    <head>
+        <title>Digital Portfolio - Sadhiya</title>
+        <link rel="stylesheet" href="Digital_Portfolio_Sadhiya.css">
+    </head>
+    <body>
+        <div class="header">
+            <div class="navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact Info</a>
+            </div>
+        </div>
+
+        <div id="home" class="home-page"> 
+                <div class="intro-des">
+                    <h1 class="name">Hi, I'm Sadhiya</h2>
+                    <h4 class="education">Aspiring Software Developer | Web and Game Development | Future App Developer</h4>
+                    <p class="description">Exploring the world of Web Development, experimenting it with Game Development and preparing to expand into Mobile App Development.</p>
+                    <p class="quote">Turning Curiosity into code and ideas into experiences.</p>
+                    
+                    <button class="contact-button" onclick="contactMe()">Contact Me</button>
+                </div>
+                <div class="image_div">
+                    <img src="portfolio image.jpeg" class="potrait">
+                </div>  
+            
+        </div>
+    
+        <div id="about" class="about-page">
+            <div class="about-des">
+                 <div class="heading2">
+                    <h1 style="font-weight: bold;">About Me!...</h1>
+                </div>
+                <div class="description2">
+                    <p style="margin-bottom:30px;font-weight: 520;">I am a second year engineering student passionate about technology and software development. Currently pursuing my B-tech, I'm exploring web and game development while strenthening my programming skills.</p>
+                    <p>I enjoy learning new technologies,building creative projects and turning ideas into meaningful digital experiences.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="skills" class="skills-page">
+            <div style="margin-left: 30px;">
+                <h1 style="transform: translateY(38px);">What I Work With..</h1>
+            </div>
+            
+            <div class="container">
+                <div class="skill-cont">
+                    <img src="languages.jpeg" class="skill-image">
+                    <p class="main-head">Programming languages</p>
+                    <p class="main-des">C &middot Python</p>
+                </div>
+                <div class="skill-cont">
+                    <img src="web.jpeg" class="skill-image">
+                    <p class="main-head">Web Development</p>
+                    <p class="main-des">HTML &middot Javascript</p>
+                </div>
+                <div class="skill-cont">
+                    <img src="sql.jpeg" class="skill-image">
+                    <p class="main-head">Database</p>
+                    <p class="main-des">SQL</p>
+                </div>
+                <div class="skill-cont">
+                    <img src="game.jpeg" class="skill-image">
+                    <p class="main-head">Game Development</p>
+                    <p class="main-des">GD Script &middot currently learning</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="contact" class="contact-page">
+            <div class="description3">
+                <h1 style="margin-bottom:30px;">Get in Touch</h1>
+                <p style="margin-bottom:30px;">Let's start a conversation.Share your vision and we will help you to turn it into a refined experience</p>
+                <div class="logo-main-cont">
+                    <div class="logo-cont">
+                        <button class="contact-img-button"><a href=""><img src="github.png" class="logo-img"></a></button>
+                    </div>
+                    <div class="logo-cont">
+                        <button class="contact-img-button"><a href="n230785@rguktn.ac.in"><img src="mail-logo.png" class="logo-img"></a></button>
+                    </div>
+                    <div class="logo-cont">
+                        <button class="contact-img-button"><a href="https://www.linkedin.com/in/khaja-sadhiya-shaik-1a7691415/"><img src="linkdin-img.png" class="logo-img"></a></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-details">
+                <p style="font-weight: bold;margin-top: 20px;">Mail:shaikkhajasadhiya@gmail.com</p>
+                <p style="font-weight: bold;">Contact no:6303336117</p>
+            </div>
+        </div>
+        <script>
+            function contactMe(){
+                document.getElementById('contact').scrollIntoView({behavior:"smooth"});
+            }
+        </script>
+    </body>
+</html>
